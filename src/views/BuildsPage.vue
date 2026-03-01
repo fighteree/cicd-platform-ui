@@ -21,7 +21,7 @@
       :row-class-name="tableRowClassName"
     >
       <el-table-column type="selection" width="48" />
-      <el-table-column prop="buildNo" label="构建号" width="80" />
+      <el-table-column prop="buildNo" label="构建ID" width="80" />
       <el-table-column prop="branch" label="分支" width="100" />
       <el-table-column prop="version" label="版本号" width="100">
         <template #default="{ row }">{{ row.version || '-' }}</template>
