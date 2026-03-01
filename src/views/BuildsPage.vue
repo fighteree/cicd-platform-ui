@@ -6,11 +6,12 @@
         <el-button type="danger" :disabled="selectedIds.length === 0" @click="batchDelete">批量删除</el-button>
       </div>
       <div class="right">
-        <el-button class="btn-feedback" @click="load">刷新</el-button>
+        <el-button class="btn-feedback" @click="load">
+          重新加载</el-button>
       </div>
     </div>
 
-    <div class="table-note text-muted">高亮行为当前运行版本</div>
+    <div class="table-note text-muted">高亮行为当前运行版</div>
     <el-table
       :data="rows"
       style="width: 100%"
